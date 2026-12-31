@@ -1,96 +1,88 @@
-# 🚗 Vehicles Sales Dashboard – Power BI Project
+# 🚗 Vehicle Sales Analysis | Power BI Dashboard
 
-![image](https://github.com/user-attachments/assets/0da04b45-233d-444c-9f3b-5c0462c1fbe0)
+![Vehicle sales dashboard preview](https://github.com/user-attachments/assets/0da04b45-233d-444c-9f3b-5c0462c1fbe0)
 
-
-
-![Power BI](https://img.shields.io/badge/Built%20With-Power%20BI-yellow?style=flat&logo=power-bi)
+![Power BI](https://img.shields.io/badge/Built%20with-Power%20BI-yellow?style=flat&logo=power-bi)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-blue)
 
-A clean, interactive, and insight-rich Power BI dashboard that analyzes vehicle sales data across different product lines, countries, years, and more. This report is ideal for stakeholders looking to track performance, identify top markets, and analyze sales distribution across products and regions.
+## 📌 Project Overview
 
----
+An interactive Power BI dashboard that analyzes vehicle sales across product lines, countries, customers, and years. It is designed to help explore sales performance, compare markets, and identify products that contribute to overall revenue.
 
-## 📊 Key Metrics
+## 🎯 Project Objectives
 
-The dashboard displays the following high-level KPIs:
+- Track overall sales, orders, customers, and average sales.
+- Compare sales across product lines and individual product codes.
+- Understand country-level sales distribution.
+- Explore sales trends across the available years.
+- Review order quantities and sales performance in a detailed table.
 
-- **Total Sales**: `$10.0M` – Sum of sales over the selected date range.
-- **Total Orders**: `307` – Total number of unique sales orders.
-- **Total Customers**: `92` – Number of distinct customers.
-- **Average Sales**: `$3.6K` – Average revenue per order.
+## 📊 Key Performance Indicators
 
----
+The existing dashboard documentation reports these headline metrics:
 
-## 📈 Visualizations Breakdown
+| KPI | Reported value |
+|---|---:|
+| Total Sales | $10.0M |
+| Total Orders | 307 |
+| Total Customers | 92 |
+| Average Sales | $3.6K |
 
-### 🔹 Sales by Product Line
-- Line chart showing total sales across product categories such as Classic Cars, Vintage Cars, Motorcycles, etc.
-- Highlights product lines that contribute the most to overall sales.
+*These are the figures documented for the dashboard; results may change when filters are applied.*
 
-### 🔹 Sales by Product Code
-- Waterfall-style column chart to show performance of individual products.
-- Helps identify best-selling and underperforming product codes.
+## 🔎 Dashboard Insights
 
-### 🔹 Top 6 Sales by Country
-- Donut chart representing country-wise sales distribution.
-- The USA leads with ~49% of total sales, followed by Spain and France.
+### Product Line Performance
+Compare sales across product lines such as Classic Cars, Vintage Cars, and Motorcycles to identify major revenue contributors.
 
-### 🔹 Total Sales by Year
-- Bar chart to analyze sales trends across years (2003, 2004, 2005).
-- Identifies peak sales years for strategic planning.
+### Product-Level Analysis
+Use the product-code visual to compare sales performance and spot stronger and weaker products.
 
-### 🔹 Sales Table
-- Detailed matrix showing sales by country, product line, quantity ordered, and total sales.
-- Includes conditional formatting to easily spot top values.
+### Country-Level Distribution
+Explore the contribution of different countries. The existing project notes report the USA as the largest contributor, at approximately 49%, followed by Spain and France.
 
-### 🔹 Date Filter
-- Custom date slicer (2003-2005) allows time-based filtering for any visual.
+### Yearly Sales Trends
+Review sales across 2003, 2004, and 2005 to identify changes in performance over time.
 
----
+### Detailed Sales Table
+Compare country, product line, quantity ordered, and total sales in a detailed matrix with conditional formatting.
 
-## 📁 Dataset Overview
+## 🖥️ Dashboard Preview
 
-- **Source**: Embedded within the `.pbix` file
-- **Fields**:
-  - Product Line, Product Code
-  - Order Date
-  - Sales Amount, Quantity Ordered
-  - Country, Customer Name
-- **No external data source required**
+The dashboard image above provides an overview of the report. Open the Power BI file to interact with the complete visuals and date filter.
 
----
+## 🗂️ Dataset Overview
 
-## 🎯 Target Audience
+The project documentation describes the dataset as embedded in the Power BI file, with fields including:
 
-This dashboard is designed for:
+- Product line and product code
+- Order date
+- Sales amount and quantity ordered
+- Country and customer name
 
-- 🧑‍💼 Sales Executives
-- 📊 Business Analysts
-- 🧠 Data Enthusiasts learning Power BI
-- 🏢 Decision Makers seeking market insights
+No external live data connection is described.
 
----
+## 🛠️ Tools & Technologies
 
-## 🛠️ Getting Started
+- **Power BI Desktop** — report development and interactive visualizations
+- **Power Query** — data preparation and transformation
+- **DAX** — measures and KPI calculations
+- **Visualizations** — KPI cards, bar charts, donut charts, and matrix/table visuals
 
-1. Download and install **[Power BI Desktop](https://powerbi.microsoft.com/desktop/)**.
-2. Clone or download this repository.
-3. Open `vehicles sales.pbix` in Power BI Desktop.
-4. Use filters and slicers to interact with the visuals.
-5. Modify visuals, styles, or data fields as needed for your own use case.
+## 🚀 How to Explore
 
----
-## 🔮 Future Enhancements  
-- 🔹 Integrate real-time Netflix data (if available).  
-- 🔹 Add sentiment analysis on movie descriptions.  
-- 🔹 Enhance filtering options for better customization.  
+1. Clone or download this repository.
+2. Open `vehicles sales.pbix` in Power BI Desktop.
+3. Use the date slicer and report visuals to explore the available data.
+4. Compare sales by year, country, product line, and product code.
 
----
+## ⚠️ Scope & Limitations
 
-## 👨‍💻 Author  
-Vijay Krishna |   https://github.com/Vijaykrishna2000
+The analysis is based on the dataset embedded in the project file and covers the documented years 2003–2005. It is not a live vehicle-sales feed. Results should be interpreted within the scope and quality of the source data.
 
-📌 **If you find this project useful, don’t forget to ⭐ the repo!** 😊  
+## 👨‍💻 Author
 
+**Vijay Krishna**  
+[GitHub](https://github.com/Vijaykrishna2000) · [LinkedIn](https://www.linkedin.com/in/vijaykrishna200015/)
+
+If you find this project useful, feel free to ⭐ the repository or share feedback.
